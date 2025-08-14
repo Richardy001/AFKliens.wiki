@@ -34,13 +34,13 @@ Paulo Antonio Henrich
 Local e data:
 Chapeco, 14.08.2025
 
-# 2.1	Resumo do Projeto:
+# Resumo da Ideia do Projeto:
 
-AFKliens é um jogo mobile no estilo shoot ‘em up com pegada arcade, onde o jogador comanda uma nave espacial enfrentando chuva de cometas em batalhas intensas. A ação mistura combate ativo e mecânicas idle, permitindo ganhar pontos e recursos mesmo quando o jogador está offline.
+AFKliens é um jogo mobile no estilo shoot’ em up com pegada arcade, em que o jogador comanda uma nave espacial enfrentando uma chuva de cometas em batalhas intensas. A ação combina combate ativo com mecânicas idle, permitindo acumular pontos e recursos mesmo quando o jogador está offline.
 
-Durante as partidas, é possível acumular pontuação para investir em upgrades que melhoram armas, escudos e velocidade, além de liberar novas aparências para a nave e cenários cada vez mais elaborados. O progresso é dividido em fases com chefes desafiadores (boss fights), cada um com padrões únicos de ataque.
+Durante as partidas, é possível acumular pontuação para investir em melhorias que aumentam o poder das armas, a resistência dos escudos e a velocidade da nave, além de liberar novas aparências e cenários cada vez mais elaborados. O progresso é dividido em fases com chefes desafiadores (boss fights), cada um com padrões únicos de ataque.
 
-A cada avanço, o jogador desbloqueia modificadores que tornam as próximas tentativas mais estratégicas, com possibilidade de resets para receber bônus permanentes, no melhor estilo roguelike.
+A cada avanço, o jogador desbloqueia modificadores que tornam as próximas tentativas mais estratégicas, com a possibilidade de realizar resets para receber bônus permanentes, no melhor estilo roguelike.
 
 Com jogabilidade simples e controles responsivos, AFKliens combina ação frenética, progressão contínua e personalização, oferecendo partidas rápidas, mas com profundidade suficiente para manter o jogador engajado por horas.
 
